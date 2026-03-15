@@ -1,0 +1,13 @@
+{
+  "name": "managely",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@10.17.1",
+  "scripts": {
+    "dev:web": "pnpm --filter @managely/web dev",
+    "dev:api": "pnpm --filter @managely/api dev",
+    "build:web": "pnpm --filter @managely/web build",
+    "deploy:api": "pnpm --filter @managely/api deploy",
+    "lint:web": "pnpm --filter @managely/web lint"
+  }
+}
